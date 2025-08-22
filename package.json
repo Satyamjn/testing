@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "npm start",
-    "dev": "npm run dev",
-    "build": "npm run build"
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'Build completed'"
   },
   "dependencies": {},
   "devDependencies": {}
